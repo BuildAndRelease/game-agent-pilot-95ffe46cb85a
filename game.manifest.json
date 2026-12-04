@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "template_version": "phaser-v2",
+  "sdk_version": "platform-game-sdk-1",
+  "contract_version": "platform-game-api-0.4.0",
+  "save_schema": "schema/save.schema.json",
+  "ruleset": "rules/ruleset.json",
+  "capabilities": ["guest", "ms-web-sdk", "save", "leaderboard"],
+  "entry_contract": {
+    "locator_fields": ["game_id", "activity_id", "release_id"],
+    "query_or_path_supported": true,
+    "first_business_screen": "guest-or-login"
+  }
+}
