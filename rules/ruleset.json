@@ -1,0 +1,19 @@
+{
+  "leaderboard": {
+    "enabled": true,
+    "save_slot": "default",
+    "eligibility": {
+      "path": "leaderboard.eligible",
+      "equals": true
+    },
+    "sort": [
+      {
+        "path": "leaderboard.best_score",
+        "type": "integer",
+        "order": "desc"
+      }
+    ],
+    "ties": "shared_rank",
+    "rank_style": "competition"
+  }
+}
