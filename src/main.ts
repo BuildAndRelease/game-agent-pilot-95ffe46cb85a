@@ -411,3 +411,5 @@ retryContextButton.addEventListener("click", () => window.location.reload());
 window.addEventListener("pagehide", () => activeGame?.destroy(), { once: true });
 
 void boot();
+
+/* step3-e2e-1796355063238979000 */
